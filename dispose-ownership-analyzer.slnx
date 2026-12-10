@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DisposeOwnership.Attributes/DisposeOwnership.Attributes.csproj" />
+    <Project Path="src/DisposeOwnership.Analyzers/DisposeOwnership.Analyzers.csproj" />
+    <Project Path="src/DisposeOwnership.CodeFixes/DisposeOwnership.CodeFixes.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DisposeOwnership.Tests/DisposeOwnership.Tests.csproj" />
+  </Folder>
+</Solution>
