@@ -1,0 +1,55 @@
+{
+  "ignoredTypes": [
+    "System.Threading.Tasks.Task",
+    "System.Threading.Tasks.Task`1",
+    "System.Threading.CancellationTokenRegistration"
+  ],
+  "ownedFactories": [
+    { "type": "System.IO.File", "method": "OpenRead" },
+    { "type": "System.IO.File", "method": "OpenWrite" },
+    { "type": "System.IO.File", "method": "Open" },
+    { "type": "System.IO.File", "method": "Create" },
+    { "type": "System.IO.File", "method": "OpenText" },
+    { "type": "System.IO.File", "method": "CreateText" },
+    { "type": "System.IO.File", "method": "AppendText" },
+    { "type": "System.IO.FileInfo", "method": "OpenRead" },
+    { "type": "System.IO.FileInfo", "method": "OpenWrite" },
+    { "type": "System.IO.FileInfo", "method": "Open" },
+    { "type": "System.IO.FileInfo", "method": "Create" },
+    { "type": "System.Net.Http.HttpClient", "method": "Send" },
+    { "type": "Microsoft.EntityFrameworkCore.IDbContextFactory`1", "method": "CreateDbContext" }
+  ],
+  "asyncFactories": [
+    { "type": "System.Net.Http.HttpClient", "method": "GetAsync" },
+    { "type": "System.Net.Http.HttpClient", "method": "PostAsync" },
+    { "type": "System.Net.Http.HttpClient", "method": "PutAsync" },
+    { "type": "System.Net.Http.HttpClient", "method": "PatchAsync" },
+    { "type": "System.Net.Http.HttpClient", "method": "DeleteAsync" },
+    { "type": "System.Net.Http.HttpClient", "method": "SendAsync" },
+    { "type": "System.Net.Http.HttpMessageInvoker", "method": "SendAsync" },
+    { "type": "System.Net.Http.HttpContent", "method": "ReadAsStreamAsync" },
+    { "type": "Microsoft.EntityFrameworkCore.IDbContextFactory`1", "method": "CreateDbContextAsync" }
+  ],
+  "borrowedReturns": [
+    { "type": "System.Diagnostics.Process", "method": "GetCurrentProcess" },
+    { "type": "System.Console", "method": "OpenStandardInput" },
+    { "type": "System.Console", "method": "OpenStandardOutput" },
+    { "type": "System.Console", "method": "OpenStandardError" }
+  ],
+  "transfers": [
+    { "type": "System.IO.StreamReader", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.StreamWriter", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.BinaryReader", "method": ".ctor", "parameter": "input", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.BinaryWriter", "method": ".ctor", "parameter": "output", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.BufferedStream", "method": ".ctor", "parameter": "stream" },
+    { "type": "System.IO.Compression.GZipStream", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.Compression.DeflateStream", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.Compression.BrotliStream", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.IO.Compression.ZipArchive", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.Security.Cryptography.CryptoStream", "method": ".ctor", "parameter": "stream", "flag": "leaveOpen", "transferWhen": false },
+    { "type": "System.Net.Security.SslStream", "method": ".ctor", "parameter": "innerStream", "flag": "leaveInnerStreamOpen", "transferWhen": false },
+    { "type": "System.Net.Http.HttpClient", "method": ".ctor", "parameter": "handler", "flag": "disposeHandler", "transferWhen": true },
+    { "type": "System.Net.Http.HttpMessageInvoker", "method": ".ctor", "parameter": "handler", "flag": "disposeHandler", "transferWhen": true },
+    { "type": "System.Net.Http.StreamContent", "method": ".ctor", "parameter": "content" }
+  ]
+}
